@@ -7,6 +7,8 @@ using System.Threading.Tasks;
 namespace WebAPI_ClientDemoConsole
 {
     //Httpclient Model
+    //student class
+
 
     public class Student
     {
